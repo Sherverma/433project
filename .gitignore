@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local duplicate data drop
+/customer_booking.csv
+
+# Report and course submission files
+/report/
+*.pdf

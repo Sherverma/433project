@@ -1,0 +1,38 @@
+{
+  "target_column": "booking_complete",
+  "id_column": "record_id",
+  "numeric_features": [
+    "num_passengers",
+    "purchase_lead_capped",
+    "length_of_stay_capped",
+    "flight_hour",
+    "flight_duration",
+    "wants_extra_baggage",
+    "wants_preferred_seat",
+    "wants_in_flight_meals",
+    "is_weekend_flight",
+    "purchase_lead_outlier",
+    "length_of_stay_outlier",
+    "ancillary_count",
+    "any_ancillary",
+    "lead_to_stay_ratio",
+    "lead_weekend_interaction"
+  ],
+  "categorical_features": [
+    "sales_channel",
+    "trip_type",
+    "flight_day",
+    "purchase_lead_bucket",
+    "length_of_stay_bucket",
+    "flight_hour_band",
+    "haul_bucket",
+    "party_size_band",
+    "service_intensity",
+    "market_profile",
+    "route_grouped",
+    "origin_grouped",
+    "departure_grouped",
+    "arrival_grouped"
+  ],
+  "business_design_note": "Features prioritize operational interpretability. High-cardinality markets are grouped into stable buckets to keep the workflow reusable and calibration-friendly."
+}

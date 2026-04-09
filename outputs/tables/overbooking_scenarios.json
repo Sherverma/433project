@@ -1,0 +1,19 @@
+{
+  "scenarios": {
+    "network_baseline": {},
+    "stable_high_volume_route": {
+      "route": "PENTPE"
+    },
+    "fragile_high_volume_route": {
+      "route": "ICNSYD"
+    },
+    "ancillary_rich_roundtrip": {
+      "trip_type": "RoundTrip",
+      "sales_channel": "Internet",
+      "service_intensity": [
+        "one_add_on",
+        "multi_add_on"
+      ]
+    }
+  }
+}

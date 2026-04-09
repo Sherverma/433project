@@ -1,0 +1,96 @@
+{
+  "best_model_name": "logistic_regression",
+  "feature_columns": [
+    "num_passengers",
+    "purchase_lead_capped",
+    "length_of_stay_capped",
+    "flight_hour",
+    "flight_duration",
+    "wants_extra_baggage",
+    "wants_preferred_seat",
+    "wants_in_flight_meals",
+    "is_weekend_flight",
+    "purchase_lead_outlier",
+    "length_of_stay_outlier",
+    "ancillary_count",
+    "any_ancillary",
+    "lead_to_stay_ratio",
+    "lead_weekend_interaction",
+    "sales_channel",
+    "trip_type",
+    "flight_day",
+    "purchase_lead_bucket",
+    "length_of_stay_bucket",
+    "flight_hour_band",
+    "haul_bucket",
+    "party_size_band",
+    "service_intensity",
+    "market_profile",
+    "route_grouped",
+    "origin_grouped",
+    "departure_grouped",
+    "arrival_grouped"
+  ],
+  "numeric_features": [
+    "num_passengers",
+    "purchase_lead_capped",
+    "length_of_stay_capped",
+    "flight_hour",
+    "flight_duration",
+    "wants_extra_baggage",
+    "wants_preferred_seat",
+    "wants_in_flight_meals",
+    "is_weekend_flight",
+    "purchase_lead_outlier",
+    "length_of_stay_outlier",
+    "ancillary_count",
+    "any_ancillary",
+    "lead_to_stay_ratio",
+    "lead_weekend_interaction"
+  ],
+  "categorical_features": [
+    "sales_channel",
+    "trip_type",
+    "flight_day",
+    "purchase_lead_bucket",
+    "length_of_stay_bucket",
+    "flight_hour_band",
+    "haul_bucket",
+    "party_size_band",
+    "service_intensity",
+    "market_profile",
+    "route_grouped",
+    "origin_grouped",
+    "departure_grouped",
+    "arrival_grouped"
+  ],
+  "test_metrics": {
+    "roc_auc": 0.7822583393208196,
+    "pr_auc": 0.36424187268559555,
+    "log_loss": 0.35576815765499104,
+    "brier_score": 0.11029369187173241
+  },
+  "validation_metrics_table": [
+    {
+      "model_name": "logistic_regression",
+      "roc_auc": 0.7849452509649766,
+      "pr_auc": 0.3604979369106154,
+      "log_loss": 0.35468287592579495,
+      "brier_score": 0.11042531734995577
+    },
+    {
+      "model_name": "gradient_boosting",
+      "roc_auc": 0.7792949008470216,
+      "pr_auc": 0.35897414862414906,
+      "log_loss": 0.35989549627969164,
+      "brier_score": 0.1109493458927839
+    },
+    {
+      "model_name": "random_forest",
+      "roc_auc": 0.7790149534624319,
+      "pr_auc": 0.3643307391218459,
+      "log_loss": 0.36313217406864307,
+      "brier_score": 0.11149572233140344
+    }
+  ]
+}

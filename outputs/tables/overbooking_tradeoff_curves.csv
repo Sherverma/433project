@@ -1,0 +1,105 @@
+scenario_name,scenario_filters,overbook_seats,seat_authorization,accepted_bookings,accepted_seats,expected_show_up_seats,expected_boarded_passengers,expected_empty_seats,denied_boarding_probability,expected_denied_boardings,p95_show_up_seats,expected_revenue,expected_net_value
+network_baseline,{},0,180,117,180,158.0664,158.0664,21.9336,0.0,0.0,166.0,41097.264,41097.264
+network_baseline,{},1,181,117,181,159.3206,159.3206,20.6794,0.0,0.0,168.0,41423.356,41423.356
+network_baseline,{},2,182,118,182,160.0846,160.0846,19.9154,0.0,0.0,169.0,41621.996,41621.996
+network_baseline,{},3,183,119,183,161.128,161.128,18.872,0.0,0.0,170.0,41893.28,41893.28
+network_baseline,{},4,184,118,184,161.681,161.681,18.319,0.0,0.0,170.0,42037.06,42037.06
+network_baseline,{},5,185,119,185,162.3966,162.3966,17.6034,0.0,0.0,171.0,42223.116,42223.116
+network_baseline,{},6,186,120,186,163.2702,163.2702,16.7298,0.0,0.0,172.0,42450.252,42450.252
+network_baseline,{},7,187,121,187,164.1036,164.1036,15.8964,0.0,0.0,173.0,42666.936,42666.936
+network_baseline,{},8,188,122,188,164.7172,164.716,15.284,0.0008,0.0012,173.0,42826.16,42825.236
+network_baseline,{},9,189,122,189,166.006,166.0048,13.9952,0.0008,0.0012,175.0,43161.248,43160.324
+network_baseline,{},10,190,123,190,166.7294,166.7256,13.2744,0.0026,0.0038,176.0,43348.656,43345.73
+network_baseline,{},11,191,124,191,167.584,167.5742,12.4258,0.0054,0.0098,176.0,43569.292,43561.746
+network_baseline,{},12,192,125,192,168.6456,168.6246,11.3754,0.011,0.021,178.0,43842.396,43826.226
+network_baseline,{},13,193,125,193,169.5302,169.482,10.518,0.0178,0.0482,178.0,44065.32,44028.206
+network_baseline,{},14,194,126,194,170.428,170.3656,9.6344,0.0296,0.0624,179.0,44295.056,44247.008
+network_baseline,{},15,195,126,195,171.0406,170.9376,9.0624,0.0402,0.103,180.0,44443.776,44364.466
+network_baseline,{},16,196,127,196,171.8516,171.7092,8.2908,0.0568,0.1424,181.0,44644.392,44534.744
+network_baseline,{},17,197,128,197,172.7232,172.5136,7.4864,0.0788,0.2096,182.0,44853.536,44692.144
+network_baseline,{},18,198,129,198,173.896,173.5388,6.4612,0.1176,0.3572,183.0,45120.088,44845.044
+network_baseline,{},19,199,130,199,174.612,174.1566,5.8434,0.1484,0.4554,183.0,45280.716,44930.058
+network_baseline,{},20,200,131,200,175.1926,174.611,5.389,0.1784,0.5816,184.0,45398.86,44951.028
+network_baseline,{},21,201,132,201,175.9126,175.1444,4.8556,0.2194,0.7682,185.0,45537.544,44946.03
+network_baseline,{},22,202,133,202,177.0806,176.0386,3.9614,0.2792,1.042,186.0,45770.036,44967.696
+network_baseline,{},23,203,134,203,177.823,176.4864,3.5136,0.3336,1.3366,187.0,45886.464,44857.282
+network_baseline,{},24,204,134,204,178.4804,176.9018,3.0982,0.3812,1.5786,187.0,45994.468,44778.946
+network_baseline,{},25,205,135,205,179.2614,177.3114,2.6886,0.4314,1.95,188.0,46100.964,44599.464
+stable_high_volume_route,{'route': 'PENTPE'},0,180,97,180,177.99,177.99,2.01,0.0,0.0,180.0,46277.4,46277.4
+stable_high_volume_route,{'route': 'PENTPE'},1,181,98,181,178.992,178.6788,1.3212,0.3132,0.3132,181.0,46456.488,46215.324
+stable_high_volume_route,{'route': 'PENTPE'},2,182,98,182,179.975,179.1702,0.8298,0.5022,0.8048,182.0,46584.252,45964.556
+stable_high_volume_route,{'route': 'PENTPE'},3,183,99,183,180.9858,179.4886,0.5114,0.6782,1.4972,183.0,46667.036,45514.192
+stable_high_volume_route,{'route': 'PENTPE'},4,184,100,184,181.9224,179.6534,0.3466,0.797,2.269,184.0,46709.884,44962.754
+stable_high_volume_route,{'route': 'PENTPE'},5,185,100,185,182.952,179.7994,0.2006,0.8688,3.1526,185.0,46747.844,44320.342
+stable_high_volume_route,{'route': 'PENTPE'},6,186,99,186,183.896,179.8838,0.1162,0.9106,4.0122,186.0,46769.788,43680.394
+stable_high_volume_route,{'route': 'PENTPE'},7,187,100,187,184.9358,179.9238,0.0762,0.9422,5.012,187.0,46780.188,42920.948
+stable_high_volume_route,{'route': 'PENTPE'},8,188,101,188,185.9068,179.955,0.045,0.967,5.9518,188.0,46788.3,42205.414
+stable_high_volume_route,{'route': 'PENTPE'},9,189,101,189,186.8554,179.9744,0.0256,0.9812,6.881,189.0,46793.344,41494.974
+stable_high_volume_route,{'route': 'PENTPE'},10,190,102,190,187.8936,179.9852,0.0148,0.9866,7.9084,190.0,46796.152,40706.684
+stable_high_volume_route,{'route': 'PENTPE'},11,191,102,191,188.8896,179.9904,0.0096,0.9932,8.8992,191.0,46797.504,39945.12
+stable_high_volume_route,{'route': 'PENTPE'},12,192,103,192,189.8632,179.9958,0.0042,0.996,9.8674,192.0,46798.908,39201.01
+stable_high_volume_route,{'route': 'PENTPE'},13,193,104,193,190.8764,179.998,0.002,0.9984,10.8784,193.0,46799.48,38423.112
+stable_high_volume_route,{'route': 'PENTPE'},14,194,105,194,191.87,179.999,0.001,0.999,11.871,194.0,46799.74,37659.07
+stable_high_volume_route,{'route': 'PENTPE'},15,195,106,195,192.8254,179.9996,0.0004,0.9994,12.8258,195.0,46799.896,36924.03
+stable_high_volume_route,{'route': 'PENTPE'},16,196,107,196,193.8222,179.9996,0.0004,0.9998,13.8226,196.0,46799.896,36156.494
+stable_high_volume_route,{'route': 'PENTPE'},17,197,107,197,194.853,180.0,0.0,1.0,14.853,197.0,46800.0,35363.19
+stable_high_volume_route,{'route': 'PENTPE'},18,198,108,198,195.7768,180.0,0.0,1.0,15.7768,198.0,46800.0,34651.864
+stable_high_volume_route,{'route': 'PENTPE'},19,199,108,199,196.8084,180.0,0.0,1.0,16.8084,199.0,46800.0,33857.532
+stable_high_volume_route,{'route': 'PENTPE'},20,200,109,200,197.761,180.0,0.0,1.0,17.761,200.0,46800.0,33124.03
+stable_high_volume_route,{'route': 'PENTPE'},21,201,108,201,198.7252,180.0,0.0,1.0,18.7252,201.0,46800.0,32381.596
+stable_high_volume_route,{'route': 'PENTPE'},22,202,109,202,199.7784,180.0,0.0,1.0,19.7784,202.0,46800.0,31570.632
+stable_high_volume_route,{'route': 'PENTPE'},23,203,109,203,200.7712,180.0,0.0,1.0,20.7712,203.0,46800.0,30806.176
+stable_high_volume_route,{'route': 'PENTPE'},24,204,110,204,201.6806,180.0,0.0,1.0,21.6806,204.0,46800.0,30105.938
+stable_high_volume_route,{'route': 'PENTPE'},25,205,111,205,202.7602,180.0,0.0,1.0,22.7602,205.0,46800.0,29274.646
+fragile_high_volume_route,{'route': 'ICNSYD'},0,180,133,180,134.9866,134.9866,45.0134,0.0,0.0,147.0,35096.516,35096.516
+fragile_high_volume_route,{'route': 'ICNSYD'},1,181,134,181,135.5306,135.5306,44.4694,0.0,0.0,147.0,35237.956,35237.956
+fragile_high_volume_route,{'route': 'ICNSYD'},2,182,134,182,136.5908,136.5908,43.4092,0.0,0.0,149.0,35513.608,35513.608
+fragile_high_volume_route,{'route': 'ICNSYD'},3,183,135,183,137.1874,137.1874,42.8126,0.0,0.0,149.0,35668.724,35668.724
+fragile_high_volume_route,{'route': 'ICNSYD'},4,184,136,184,138.0616,138.0616,41.9384,0.0,0.0,150.0,35896.016,35896.016
+fragile_high_volume_route,{'route': 'ICNSYD'},5,185,137,185,138.8964,138.8964,41.1036,0.0,0.0,151.0,36113.064,36113.064
+fragile_high_volume_route,{'route': 'ICNSYD'},6,186,135,186,139.641,139.641,40.359,0.0,0.0,152.0,36306.66,36306.66
+fragile_high_volume_route,{'route': 'ICNSYD'},7,187,136,187,140.2158,140.2158,39.7842,0.0,0.0,153.0,36456.108,36456.108
+fragile_high_volume_route,{'route': 'ICNSYD'},8,188,137,188,140.9174,140.9174,39.0826,0.0,0.0,153.0,36638.524,36638.524
+fragile_high_volume_route,{'route': 'ICNSYD'},9,189,138,189,141.8374,141.8374,38.1626,0.0,0.0,155.0,36877.724,36877.724
+fragile_high_volume_route,{'route': 'ICNSYD'},10,190,138,190,142.4812,142.4812,37.5188,0.0,0.0,155.0,37045.112,37045.112
+fragile_high_volume_route,{'route': 'ICNSYD'},11,191,139,191,143.2666,143.2666,36.7334,0.0,0.0,156.0,37249.316,37249.316
+fragile_high_volume_route,{'route': 'ICNSYD'},12,192,140,192,143.9946,143.9946,36.0054,0.0,0.0,157.0,37438.596,37438.596
+fragile_high_volume_route,{'route': 'ICNSYD'},13,193,141,193,144.6246,144.6246,35.3754,0.0,0.0,157.0,37602.396,37602.396
+fragile_high_volume_route,{'route': 'ICNSYD'},14,194,142,194,145.5232,145.5232,34.4768,0.0,0.0,158.0,37836.032,37836.032
+fragile_high_volume_route,{'route': 'ICNSYD'},15,195,143,195,146.1812,146.1812,33.8188,0.0,0.0,159.0,38007.112,38007.112
+fragile_high_volume_route,{'route': 'ICNSYD'},16,196,144,196,147.0028,147.0028,32.9972,0.0,0.0,160.0,38220.728,38220.728
+fragile_high_volume_route,{'route': 'ICNSYD'},17,197,145,197,147.7318,147.7318,32.2682,0.0,0.0,160.0,38410.268,38410.268
+fragile_high_volume_route,{'route': 'ICNSYD'},18,198,145,198,148.641,148.641,31.359,0.0,0.0,162.0,38646.66,38646.66
+fragile_high_volume_route,{'route': 'ICNSYD'},19,199,146,199,149.2464,149.2464,30.7536,0.0,0.0,162.0,38804.064,38804.064
+fragile_high_volume_route,{'route': 'ICNSYD'},20,200,145,200,150.0908,150.0908,29.9092,0.0,0.0,163.0,39023.608,39023.608
+fragile_high_volume_route,{'route': 'ICNSYD'},21,201,146,201,150.6116,150.6116,29.3884,0.0,0.0,164.0,39159.016,39159.016
+fragile_high_volume_route,{'route': 'ICNSYD'},22,202,146,202,151.4684,151.4684,28.5316,0.0,0.0,165.0,39381.784,39381.784
+fragile_high_volume_route,{'route': 'ICNSYD'},23,203,147,203,152.4714,152.4714,27.5286,0.0,0.0,166.0,39642.564,39642.564
+fragile_high_volume_route,{'route': 'ICNSYD'},24,204,148,204,152.9216,152.9214,27.0786,0.0002,0.0002,166.0,39759.564,39759.41
+fragile_high_volume_route,{'route': 'ICNSYD'},25,205,148,205,153.9192,153.9182,26.0818,0.0004,0.001,167.0,40018.732,40017.962
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",0,180,108,180,152.938,152.938,27.062,0.0,0.0,163.0,39763.88,39763.88
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",1,181,109,181,154.0054,154.0054,25.9946,0.0,0.0,164.0,40041.404,40041.404
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",2,182,110,182,154.7868,154.7868,25.2132,0.0,0.0,165.0,40244.568,40244.568
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",3,183,110,183,155.5752,155.5752,24.4248,0.0,0.0,166.0,40449.552,40449.552
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",4,184,111,184,156.368,156.368,23.632,0.0,0.0,167.0,40655.68,40655.68
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",5,185,112,185,157.1488,157.1488,22.8512,0.0,0.0,168.0,40858.688,40858.688
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",6,186,113,186,157.7106,157.7106,22.2894,0.0,0.0,168.0,41004.756,41004.756
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",7,187,114,187,158.6782,158.6776,21.3224,0.0002,0.0006,169.0,41256.176,41255.714
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",8,188,109,188,159.079,159.079,20.921,0.0,0.0,171.0,41360.54,41360.54
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",9,189,110,189,160.2868,160.2854,19.7146,0.0006,0.0014,172.0,41674.204,41673.126
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",10,190,111,190,160.7506,160.7492,19.2508,0.0006,0.0014,172.0,41794.792,41793.714
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",11,191,111,191,161.576,161.5734,18.4266,0.001,0.0026,173.0,42009.084,42007.082
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",12,192,112,192,162.4028,162.401,17.599,0.001,0.0018,174.0,42224.26,42222.874
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",13,193,113,193,163.2144,163.2028,16.7972,0.0046,0.0116,175.0,42432.728,42423.796
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",14,194,114,194,163.8544,163.8376,16.1624,0.0074,0.0168,176.0,42597.776,42584.84
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",15,195,115,195,164.5224,164.5016,15.4984,0.0102,0.0208,176.0,42770.416,42754.4
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",16,196,115,196,165.5196,165.4882,14.5118,0.0124,0.0314,177.0,43026.932,43002.754
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",17,197,116,197,166.2698,166.2208,13.7792,0.0216,0.049,178.0,43217.408,43179.678
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",18,198,117,198,166.827,166.7566,13.2434,0.0264,0.0704,179.0,43356.716,43302.508
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",19,199,117,199,167.9984,167.8974,12.1026,0.0364,0.101,180.0,43653.324,43575.554
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",20,200,118,200,168.827,168.66,11.34,0.051,0.167,181.0,43851.6,43723.01
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",21,201,119,201,169.8882,169.6466,10.3534,0.076,0.2416,182.0,44108.116,43922.084
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",22,202,120,202,170.7416,170.436,9.564,0.0912,0.3056,182.0,44313.36,44078.048
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",23,203,121,203,171.4906,171.0704,8.9296,0.1138,0.4202,183.0,44478.304,44154.75
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",24,204,122,204,172.4244,171.8794,8.1206,0.1402,0.545,184.0,44688.644,44268.994
+ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}",25,205,123,205,173.2472,172.5554,7.4446,0.1744,0.6918,185.0,44864.404,44331.718

@@ -1,0 +1,10 @@
+{
+  "initial_rows": 50000,
+  "rows_after_deduplication": 49281,
+  "dropped_duplicate_rows": 719,
+  "purchase_lead_cap_99pct": 390,
+  "length_of_stay_cap_99pct": 168,
+  "booking_complete_rate": 0.1499766644345691,
+  "encoding_note": "Raw file read with a latin1 fallback because utf-8 decoding failed.",
+  "project_framing_note": "The dataset contains booking completion rather than true airport no-show labels. The downstream optimizer therefore uses completion risk as the best available proxy for whether a reservation materializes into flown demand."
+}

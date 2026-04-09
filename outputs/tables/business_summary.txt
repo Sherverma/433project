@@ -1,0 +1,15 @@
+British Airways Customer Booking Decision-Support Summary
+
+Modeling takeaway:
+The selected model was logistic_regression, with test ROC-AUC=0.782, PR-AUC=0.364, log loss=0.356, and Brier score=0.110.
+
+Optimization takeaway:
+- ancillary_rich_roundtrip: authorize capacity plus 19 seats (denied boarding risk 3.6%, expected denied boardings 0.10).
+- fragile_high_volume_route: authorize capacity plus 25 seats (denied boarding risk 0.0%, expected denied boardings 0.00).
+- network_baseline: authorize capacity plus 15 seats (denied boarding risk 4.0%, expected denied boardings 0.10).
+- stable_high_volume_route: authorize capacity plus 0 seats (denied boarding risk 0.0%, expected denied boardings 0.00).
+
+Sensitivity takeaway:
+Across 18 stress-test combinations, recommended overbooking ranged from 16 to 25 seats.
+Higher bumping cost and tighter risk tolerance pushed the policy downward.
+Higher forecast confidence and larger capacity generally supported more aggressive overbooking.

@@ -1,0 +1,26 @@
+{
+  "random_state": 42,
+  "train_size": 0.6,
+  "validation_size": 0.2,
+  "test_size": 0.2,
+  "modeling": {
+    "n_splits_cv": 5,
+    "rare_route_threshold": 120,
+    "rare_origin_threshold": 120,
+    "rare_airport_threshold": 150
+  },
+  "business_assumptions": {
+    "base_capacity": 180,
+    "avg_revenue_per_boarded_passenger": 260.0,
+    "denied_boarding_compensation": 650.0,
+    "soft_service_penalty": 120.0,
+    "baseline_show_up_rate": 0.92,
+    "attendance_elasticity": 0.5,
+    "attendance_probability_floor": 0.75,
+    "attendance_probability_ceiling": 0.995,
+    "risk_tolerance": 0.05,
+    "forecast_concentration": 80.0,
+    "simulation_draws": 5000,
+    "max_overbook_seats": 25
+  }
+}

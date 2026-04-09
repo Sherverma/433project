@@ -1,0 +1,5 @@
+recommended_overbook_seats,recommended_authorization_seats,expected_net_value,denied_boarding_probability,expected_denied_boardings,risk_tolerance_applied,scenario_name,scenario_filters
+19,199,43575.554,0.0364,0.101,0.05,ancillary_rich_roundtrip,"{'trip_type': 'RoundTrip', 'sales_channel': 'Internet', 'service_intensity': ['one_add_on', 'multi_add_on']}"
+25,205,40017.962,0.0004,0.001,0.05,fragile_high_volume_route,{'route': 'ICNSYD'}
+15,195,44364.466,0.0402,0.103,0.05,network_baseline,{}
+0,180,46277.4,0.0,0.0,0.05,stable_high_volume_route,{'route': 'PENTPE'}
